@@ -1,0 +1,149 @@
+main {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  overflow: hidden;
+  user-select: none;
+}
+
+.HVBackground {
+  display: block;
+  width: 100%;
+  height: 1300px;
+}
+
+main h1 {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  color: #fff;
+  text-align: center;
+  border-radius: 4px;
+}
+
+main h1:hover {
+  transform: translate(-50%, -50%) scale(1.05);
+  filter: brightness(1.2);
+}
+
+main a {
+  position: absolute;
+  top: 12%;
+  left: 45%;
+  color: #fff;
+  border-style: dotted;
+  padding-left: 10px;
+  padding-top: 5px;
+  padding-right: 10px;
+  padding-bottom: 5px;
+}
+
+main a:hover {
+  background-color: rgb(76, 138, 199);
+}
+
+.positivityOfGamesContainer {
+  position: absolute;
+  top: 20%;
+  height: 60%;
+  width: 70%;
+  left: 15%;
+}
+
+.statement1 {
+  height: 25%;
+  border: solid 1px #fff;
+  border-radius: 10px;             
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);  
+  padding: 1rem;  
+}
+
+#statement1JPG {
+  height: 100%;
+  margin-left: 74.5%;
+  display: inline;
+}
+
+.statement1 h3 {
+  position: absolute;
+  color: #fff;
+  bottom: 65%;
+  width: 40%;
+  margin-left: 15%;
+  height: 30%;
+  text-align: center;
+  letter-spacing: 0.1em;
+}
+
+.statement1 h3:hover {
+  transform: translate(-5%, -5%) scale(1.05);
+  filter: brightness(1.2);
+}
+
+.statement2 {
+  margin-top: 5%;
+  height: 25%;
+  border: solid 1px #fff;
+  border-radius: 10px;             
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);  
+  padding: 1rem;  
+}
+
+#statement2JPG {
+  width: 30%;
+  height: 100%;
+  display: inline;
+}
+
+.statement2 h3 {
+  position: absolute;
+  color: #fff;
+  bottom: 28%;
+  width: 40%;
+  margin-left: 50%;
+  height: 30%;
+  text-align: center;
+  letter-spacing: 0.1em;
+}
+.statement2 h3:hover {
+  transform: translate(-5%, -5%) scale(1.05);
+  filter: brightness(1.2);
+}
+#homeview-footer{
+  min-height: 30%;
+  width: 50%;
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  text-align: center;
+  padding: 20px;
+}
+#homeview-footer div{
+  min-height: 80%;
+  width: 85%;
+  left: 25%;
+  position: absolute;
+  border: solid 1px #fff;
+  border-radius: 10px;             
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);  
+  padding: 1rem;                   
+}
+#homeview-footer div img{
+  height: 25%;
+  width: 15%;
+  position: absolute;
+  left:25%;
+}
+#homeview-footer div h3{
+  margin-top: 15%;
+  color: #fff;
+  left:0%;
+  position: relative;
+  padding-left: 25%;
+}
+#homeview-footer div h3:hover{
+  transform: translate(-5%, -5%) scale(1.05);
+  filter: brightness(1.2);
+}

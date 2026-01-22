@@ -1,0 +1,64 @@
+#loginBody {
+    height: 750px;
+    margin: 0;
+    padding: 0;
+    background: url('../images/gaming_background.jpg') no-repeat center center;
+    background-size: cover;      
+    background-attachment: fixed;
+    user-select: none;
+}
+
+#loginWrapper {
+    height: 550px;
+    position: relative;
+    margin-left: 35%;
+    margin-right: 35%;
+    top:5%;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#loginHeader {
+    height: 50px;
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 24px;
+    font-weight:100;
+    color: #e5e7eb;
+    letter-spacing: 1px;
+    user-select: none;    
+  
+}
+
+#loginForm{ 
+    height: 300px;
+}
+#loginForm input{ 
+    margin-left: 25px;
+    margin-top:13px;
+    width: 88%;
+    height: 22px;
+}
+.form-group{
+    color:#e5e7eb;
+    margin-left:5%;
+    margin-top: 3%;
+}
+.form-group label{
+    font-size: 21px;
+}
+#loginBtn{
+    width: 41%;
+    height: 40px;
+    margin-top: 10%;
+    margin-left: 30%;
+    font-size: 16px;
+}
+#loginBtn:hover{
+    background-color: #262aa0;
+    cursor: pointer;
+}
